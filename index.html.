@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primul meu site</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #10152b, #263b70);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 45px 30px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 25px;
+      box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+      animation: aparitie 1s ease;
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #cbd5ff;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    button {
+      background: #647cff;
+      color: white;
+      border: none;
+      padding: 15px 28px;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #8294ff;
+    }
+
+    @keyframes aparitie {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🚀 Salut, internet!</h1>
+
+    <p>
+      Acesta este primul meu site web,
+      creat cu ajutorul inteligenței artificiale.
+      Acesta este doar începutul!
+    </p>
+
+    <button onclick="salut()">Apasă aici!</button>
+  </div>
+
+  <script>
+    function salut() {
+      alert("Felicitări! Ai creat primul tău site! 🎉");
+    }
+  </script>
+</body>
+</html>
